@@ -1,0 +1,14 @@
+.container-new-btn{
+    display: flex;
+    flex-direction:row;
+    justify-content: center;
+}
+.table{
+    width:50vw;
+    border: 2px solid black;
+}
+.container{
+    display: flex;
+    justify-content: center;
+}
+
